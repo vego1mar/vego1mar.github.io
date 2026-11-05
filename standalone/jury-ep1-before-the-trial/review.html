@@ -1,0 +1,1462 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <title>jury ep1 — recenzja</title>
+    <meta charset="utf-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <style>
+        @font-face {
+            font-family: "ubuntu", system-ui, sans-serif;
+            src: url("../../fonts/Ubuntu-Regular.ttf");
+        }
+        body {
+            font-family: "ubuntu", system-ui, sans-serif;
+        }
+        h1 {
+            font-size: 25px;
+        }
+        h2 {
+            font-size: 20px;
+        }
+        h3 {
+            font-size: 17px;
+            color: rgb(255, 70, 70); /* salmon */
+        }
+        h3 a {
+            text-decoration: none;
+            color: rgb(255, 70, 70);
+        }
+
+        .main-content {
+            margin-left: 10%;
+            margin-right: 10%;
+            font-size: 14px;
+            padding: 0px 10px;
+            font-family: "ubuntu", system-ui, sans-serif;
+        }
+
+        .region-grey {
+            background-color: whitesmoke;
+            border-style: hidden;
+            border-radius: 10px;
+            padding-top: 1%;
+        }
+        .region-white {
+            background-color: white;
+        }
+        a {
+            text-decoration: none;
+            color: teal;
+        }
+        p {
+            line-height: 1.4;
+        }
+        blockquote {
+            border-left: 2px solid blueviolet;
+            padding-left: 1%;
+        }
+
+        .code-line {
+            font-family: "jetbrains mono", "ubuntu mono", monospace;
+            background-color: gainsboro;
+            border: 0px solid olive;
+        }
+        pre.listing-block {
+            background-color: ghostwhite;
+            overflow-x: auto;
+            overflow-y: hidden;
+            white-space: pre;
+            word-wrap: normal;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-right: 10px;
+            border: 1px solid olive;
+        }
+        pre.listing-block::before {
+            counter-reset: listing;
+        }
+        pre.listing-block code {
+            counter-increment: listing-counter;
+            font-family: "calling code", "ubuntu mono", monospace;
+            font-size: 14px;
+        }
+        pre.listing-block code::before {
+            content: counter(listing-counter) "   ";
+            display: inline-block;
+            width: 4em;
+            padding-left: 0px;
+            margin-left: auto;
+            text-align: right;
+            font-size: 12px;
+            color: olive;
+        }
+        pre {
+            margin-left: 1%;
+            margin-right: 1%;
+        }
+        
+        .images-horizontal {
+            table-layout: fixed; 
+            display: block;
+            width: 100%;
+            overflow-x: scroll; 
+            overflow-y: hidden;
+            scroll-snap-align: center;
+        }
+        .images-horizontal a {
+            text-decoration: none;
+            color: black;
+        } 
+        .images-horizontal figcaption {
+            padding-top: 5px;
+        }
+
+        img {
+            width: 50vw;
+            height: auto;
+        }
+        figcaption {
+            font-size: 12px;
+            text-align: left;
+        }
+        figure figcaption {
+            text-align: center;
+        }
+        .fighover figure {
+            display: inline-block;
+            border: 1px;
+            margin: 10px;
+        }
+        .fighover figure, .fighover img {
+            vertical-align: top;
+            width: 29vw;
+        }
+        .fighover figure, .fighover figcaption {
+            border: 1px;
+            text-align: center;
+        }
+
+        .achievements {
+            table-layout: fixed; 
+            width: 90%;
+            text-align: left;
+        }
+        .achievements--name {
+            text-align: center;
+            vertical-align: middle;
+        }
+        .achievements caption {
+            text-align: left;
+            padding-left: 1px;
+            font-weight: bold;
+        }
+        table.achievements td {
+            padding-top: 1px;
+            padding-bottom: 1px;
+            border-bottom: 1px solid rgba(128, 128, 0, 0.2);
+        }
+        .achievements td:nth-child(1) {
+            padding-left: 11px;
+            width: 70%;
+        }
+        .achievements td:nth-child(2) {
+            padding-left: 11px;
+            width: 100%;
+        }
+        .achiev-accord-desc {
+            color: gray;
+        }
+        .achievements--not-gained {
+            color: gray;
+        }
+
+        .soundtrack-ost {
+            table-layout: fixed;
+            margin: auto;
+            width: 50%;
+        }
+        .soundtrack-ost td:nth-child(2) {
+            text-align: end;
+            padding-left: 5px;
+            width: 10%;
+        }
+        .soundtrack-ost tr:nth-child(even) {
+            background-color: ghostwhite;
+        }
+        .soundtrack-ost caption {
+            font-weight: bold;
+            text-align: left;
+            margin-left: -3%;
+        }
+        .soundtrack-accordion {
+            margin-left: 1%;
+            margin-right: 1%;
+        }
+
+        .soundtrack3 {
+            table-layout: fixed;
+            margin: auto;
+            padding-left: 2%;
+            padding-right: 6%;
+            width: 100%;
+        }
+        .soundtrack3 td:nth-child(2) {
+            text-align: end;
+            padding-left: 5px;
+            width: 5%;
+        }
+        .soundtrack3 tr:nth-child(even) {
+            background-color: whitesmoke;
+        }
+        table.soundtrack3 tr td {
+            padding-left: 10px;
+            padding-right: 10px;
+            padding-top: 5px;
+            padding-bottom: 5px;
+            border-radius: 11px;
+        }
+        table.soundtrack3 td a {
+            color: blue;
+            font-size: medium;
+            font-weight: bold;
+        }
+        table.soundtrack3 td {
+            font-size: small;
+        }
+        .s3-left {
+            float: left;
+        }
+        .s3-right {
+            float: right;
+        }
+
+        .dictionary {
+            table-layout: fixed; 
+            width: 90%;
+            text-align: left;
+        }
+        .dictionary--term {
+            width: 40%;
+            text-align: center;
+            vertical-align: middle;
+        }
+        table.dictionary td {
+            padding-top: 1px;
+            padding-bottom: 2px;
+            border-bottom: 1px solid rgba(128, 128, 0, 0.2);
+        }
+
+        @media only screen and (min-width: 1px) and (max-width: 920px) {
+            .soundtrack-ost {
+                width: 100%;
+            }
+        }
+        @media only screen and (min-width: 921px) and (max-width: 1250px) {
+            .soundtrack-ost {
+                width: 70%;
+            }
+        }
+        @media only screen and (min-width: 1251px) and (max-width: 1450px) {
+            .soundtrack-ost {
+                width: 50%;
+            }
+        }
+        @media only screen and (min-width: 1451px) and (max-width: 1900px) {
+            .soundtrack-ost {
+                width: 45%;
+            }
+        }
+        @media only screen and (min-width: 1901px) {
+            .soundtrack-ost {
+                width: 30%;
+            }
+        }
+
+        details {
+            border: 1px solid olive;
+            border-radius: 8px;
+            box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.12);
+            margin-bottom: 8px;
+        }
+        details[open] summary {
+            margin-bottom: 10px;
+        }
+        summary {
+            cursor: pointer;
+            transition: all 150ms ease-in-out;
+            padding: 12px;
+        }
+        .accordion pre, .accordion p, .accordion table {
+            margin-left: 2%;
+            margin-right: 2%;
+        }
+
+        article div p, article div details, article details {
+            margin-left: 1%;
+            margin-right: 1%;
+        }
+        details figure, details figure figcaption, div figure {
+            display: block;
+            text-align: center;
+        }
+        .discussion-thread, .discussion-thread a {
+            color: gray;
+        }
+
+        figure, figure figcaption {
+            display: block;
+            text-align: center;
+        }
+        img {
+            width: 100%;
+            height: auto;
+        }
+        .maintitle {
+            font-size: x-large;
+        }
+        .subtitle {
+            font-size: small;
+            color: olive;
+        }
+
+        .soundtrack4-ost {
+            margin: auto;
+            width: 95%;
+        }
+        .soundtrack4-ost-title {
+            width: 47%;
+        }
+        .soundtrack4-ost-author {
+            width: 47%;
+        }
+        table.soundtrack4-ost td:nth-child(1) a {
+            color: blue;
+        }
+        .soundtrack4-ost td:nth-child(3) {
+            text-align: end;
+        }
+        .soundtrack4-ost tr:nth-child(even) {
+            background-color: rgb(251, 251, 251);
+        }
+
+        header {
+            font-weight: bold;
+            font-size: 14px;
+            color: darkviolet;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="main-content">
+        <section id="lead-text">
+        <h1 class="maintitle">jury - episode 1: before the trial</h1>
+        <p class="subtitle" hidden>v002 version 3.1.44</p>
+        <p class="subtitle">8/10 ciekawość</p>
+        <p>niewątpliwie gra z pomysłem na siebie, z różnorodnymi postaciami i sytuacjami; opowiadanie potrafi być wciągające, nawet jeżeli nic akurat szczególnego w części pierwszej się nie dzieje; konsekwencje wyborów potrafią być dość wyraźne i nieco zadziwia tak wielkie skupienie na nich, gdyż można wiele pominąć;</p>
+        <br>
+        </section>
+
+
+        <region id="uwagi-zebrane">
+        <article>
+            <h3><a href="#uwagi-zebrane" target="_self"># uwagi zebrane</a></h3>
+
+            <div> <!-- opowiadanie i charakterystyka -->
+            <p>wybory są ważkie jako że określają kogo zobaczymy w następnej scenie, przez co pewne informacje zdobywamy później albo w ogóle; nie można być w dobrych stosunkach ze wszystkimi; do tego charakter wyborów jest symbolizowany albo pełnym serduszkiem albo przełamanym; uzyskanie wszystkich osiągnięć wymaga pewnej gimnastyki, by zobaczyć wszystkie warianty;</p>
+            <p>występuje tu jakiś komizm, lecz ma on charakter seksualny; zarówno ten słowny, jak i sytuacyjny, odnoszą się do braku doświadczenia seksualnego;</p>
+            <p>z menu możemy wybrać opowiadanie dodatkowe (side story) dotyczące przeszłości jednej z postaci (layla’s christmas); jest to krótkie, oznacza wyraźnie swe rozdziały na czarnych planszach, i zadziwiająco ciekawe jak na coś co dzieje się w jednym miejscu;</p>
+            <details class="accordion">
+                <summary>layla</summary>
+                <figure>
+                    <source srcset="./layla-christmas.jpg" type="image/jpg">
+                    <img loading="lazy" srcset="./layla-christmas.jpg" alt="layla-christmas.jpg">
+                </figure>
+            </details>
+            <p>koniec epizodu 1. oferuje podsumowanie ze statystykami relacji z postaciami; można się dowiedzieć, jak wiele interakcji przygotowano; zakończenia poszczególnych rozdziałów oferują zgoła krótsze podsumowania; w ich przypadku maksymalna tendencja związkowa z danym dziewczęciem jest wtedy koloryzowana w tekście;</p>
+            <p>niektóre informacje od tych samych postaci są przez nie później powtarzane; można by zauważyć iż ludzie potrafią tak ze sobą rozmawiać, niejako forsując swe zdanie, jednakowoż w samej grze sprawia to nieco wrażenie déjà vu, bo przywoływane są te same zdania; a jednak tak nie jest, albowiem same postaci się do tego odnoszą na zasadzie „mówiłaś, że…”; przez chwilę wydaje się, że rozgałęzienia opowiadania, związane z podjętymi wyborami, nie zostały ze sobą należycie połączone, jak dzieje się to w wielu innych powieściach wizualnych dla dorosłych;</p>
+            <details class="accordion" open>
+                <summary>pierwsze spotkanie z alice</summary>
+                <figure>
+                    <source srcset="./alice-reception.jpg" type="image/jpg">
+                    <img loading="lazy" srcset="./alice-reception.jpg" alt="alice-reception.jpg">
+                </figure>
+            </details>
+            <br>
+            </div>
+
+            <div> <!-- grafika i artyzm -->
+            <p>wygląd postaci jest realistycznie brzydki; niemniej, są one wystarczająco atrakcyjne, by raz na jakiś czas próbować przedstawiać je jako urocze, co przede wszystkim polega na skupianiu się na wyrazach i grymasach twarzy; przy czym, można czasem dostrzec lekko przesadzone skupienie na zębach, a do tego zdarzają się gesty dłońmi;</p>
+            <details class="accordion">
+                <summary>gesty alice i lily</summary>
+                    <figure>
+                        <source srcset="./alice-a-palm.jpg" type="image/jpg">
+                        <img loading="lazy" srcset="./alice-a-palm.jpg" alt="alice-a-palm.jpg">
+                    </figure>
+                    <figure>
+                        <source srcset="./alice-b-face.jpg" type="image/jpg">
+                        <img loading="lazy" srcset="./alice-b-face.jpg" alt="alice-b-face.jpg">
+                    </figure>
+                    <figure>
+                        <source srcset="./lily-palms.jpg" type="image/jpg">
+                        <img loading="lazy" srcset="./lily-palms.jpg" alt="lily-palms.jpg">
+                    </figure>
+                    <figure>
+                        <source srcset="./lily-love.jpg" type="image/jpg">
+                        <img loading="lazy" srcset="./lily-love.jpg" alt="lily-love.jpg">
+                    </figure>
+            </details>
+            <p>autor podkreśla na początku iż gra modelowana była w programie daz3d; jednocześnie miejscami widać zacięcie do filmowych ujęć artystycznych w kadrowaniu niemych sytuacji;</p>
+            <p>podczas animacji typu pokaz slajdów, tj. gdy kolejne kadry przewijają się same po pewnym czasie, gra pokazuje nam kręcące się logo (spinner) w prawym dolnym rogu okna;</p>
+            <p>styl ambientu wydaje się być dobierany względem charakteru postaci;</p>
+            <br>
+            </div>
+
+            <div> <!-- inne i pozostałe -->
+            <p>pierwsze uruchomienie raczy nas kalibracją jasności i wyborem języka;</p>
+            <p>swobodna eksploracja (freeroam) została ograniczona do jednego statycznego kadru;</p>
+            <p>gra używa własnego ekranu powitalnego (splash screen);</p>
+            <details class="accordion">
+                <summary>rachael</summary>
+                    <figure>
+                        <source srcset="./rachael-night.jpg" type="image/jpg">
+                        <img loading="lazy" srcset="./rachael-night.jpg" alt="rachael-night.jpg">
+                    </figure>
+            </details>
+            <br>
+            </div>
+
+            <br>
+        </article>
+        <br>
+        </region>
+
+
+        <region id="kłopotliwe-osiągnięcia">
+        <article>
+            <h3><a href="#kłopotliwe-osiągnięcia" target="_self"># kłopotliwe osiągnięcia</a></h3>
+            <p></p>
+
+
+            <details class="accordion"> <!-- initial (2023-04-02) – episode 1: before the trial -->
+                <summary>initial (2023-04-02) – episode 1: before the trial</summary>
+                <table class="achievements">
+                    <colgroup>
+                        <col span="1" class="achievements--name">
+                        <col span="1">
+                    </colgroup>
+                    <tr>
+                        <td>These won’t fit me…</td>
+                        <td>Give away the present Jenny gave to you</td>
+                    </tr>
+                    <tr>
+                        <td>Wishful thinking there pal!</td>
+                        <td>You didn’t think it would be that easy did you?</td>
+                    </tr>
+                    <tr>
+                        <td>Angelic?</td>
+                        <td>Hidden achievement: Find the angel wings tattoo</td>
+                    </tr>
+                    <tr>
+                        <td>Why does it always rain on me?</td>
+                        <td>Convince Jane to shower with you.</td>
+                    </tr>
+                    <tr>
+                        <td>Something slippery this way comes…</td>
+                        <td>Find an interesting item</td>
+                    </tr>
+                    <tr>
+                        <td>Tinkle Tinkle, little star…</td>
+                        <td>IYKYK</td>
+                    </tr>
+                    <tr>
+                        <td>Snitches get stitches</td>
+                        <td>Tell Officer Frost a secret about someone else</td>
+                    </tr>
+                    <tr>
+                        <td>Slap that!</td>
+                        <td>Slap… then be slapped!</td>
+                    </tr>
+                    <tr>
+                        <td>Shot Shot Shot!</td>
+                        <td>Take a shot at dinner!</td>
+                    </tr>
+                    <tr>
+                        <td>She does what?!</td>
+                        <td>Find out a very unexpected secret…</td>
+                    </tr>
+                    <tr>
+                        <td>Rub-a-dub-dub!</td>
+                        <td>Let Jane have a bath in your room</td>
+                    </tr>
+                    <tr>
+                        <td>That’s the wong button!</td>
+                        <td>Hidden achievement: You pushed it too far!</td>
+                    </tr>
+                    <tr>
+                        <td>Part 1: Achieve all 4 endings</td>
+                        <td>End part 1 with all possible endings</td>
+                    </tr>
+                    <tr>
+                        <td>PEEPING TOM!</td>
+                        <td>Perhaps you took a peek at something you shouldn’t!?</td>
+                    </tr>
+                    <tr>
+                        <td>Nice clean teeth!</td>
+                        <td>Tell Alice the secret to nice clean teeth.</td>
+                    </tr>
+                    <tr>
+                        <td>Show your strength!</td>
+                        <td>Outmuscle Aimee in the gym!</td>
+                    </tr>
+                    <tr>
+                        <td>Man or mouse: Mouse</td>
+                        <td>You didn’t even have the guts to stick up for a woman in need? Shame on you!</td>
+                    </tr>
+                    <tr>
+                        <td>The Moon’s out!</td>
+                        <td>See a moon in daylight</td>
+                    </tr>
+                    <tr>
+                        <td>Man or mouse: Man</td>
+                        <td>Handle Jacob in the most manly fashion</td>
+                    </tr>
+                    <tr>
+                        <td>Lewd Artist</td>
+                        <td>Draw something totally inappropriate</td>
+                    </tr>
+                    <tr>
+                        <td>She’s learning!</td>
+                        <td>Help Katie try something new</td>
+                    </tr>
+                    <tr>
+                        <td>Jezabell</td>
+                        <td>IYKYK</td>
+                    </tr>
+                    <tr>
+                        <td>I can see the mountains from here!</td>
+                        <td>See two beautiful mountains in the woods</td>
+                    </tr>
+                    <tr>
+                        <td>GULP!</td>
+                        <td>Quench Jenny’s thirst</td>
+                    </tr>
+                    <tr>
+                        <td>Going Stag</td>
+                        <td>Go down to dinner alone</td>
+                    </tr>
+                    <tr>
+                        <td>Did that really happen?</td>
+                        <td>Have an experience with Jenny in an unexpected place</td>
+                    </tr>
+                    <tr>
+                        <td>Do the curtains match the carpet?</td>
+                        <td>Find out if Jane’s carpet matches the curtains.</td>
+                    </tr>
+                    <tr>
+                        <td>Just say it how it is…</td>
+                        <td>Don’t beat about the bush when interrogated by Lily.</td>
+                    </tr>
+                    <tr>
+                        <td>A spot of light bedtime reading…</td>
+                        <td>Choose Layla the most extreme book</td>
+                    </tr>
+                    <tr>
+                        <td>Attention to detail!</td>
+                        <td>Pay attention to what Jane’s wearing</td>
+                    </tr>
+                </table>
+                <br>
+            </details>
+            <ul>
+                <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3169673510">complete walkthrough</a></li>
+                <li><a href="https://steamcommunity.com/app/2258290/discussions/0/3819656548996860570/">a few questions?</a></li>
+            </ul>
+            <br>
+
+            <details class="accordion"> <!-- update #1 (2024-03-29) – episode 2: the trial of brooke lafferty -->
+                <summary>update #1 (2024-03-29) – episode 2: the trial of brooke lafferty</summary>
+                <table class="achievements">
+                    <colgroup>
+                        <col span="1" class="achievements--name">
+                        <col span="1">
+                    </colgroup>
+                    <tr class="achievements--not-gained">
+                        <td>V-Plates</td>
+                        <td>Hidden achievement: Give someone their special moment.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Perhaps a little off the sides?</td>
+                        <td>Suggest a haircut.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Tame the Tiger</td>
+                        <td>Discipline the cat in the cellar.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Sit on that!</td>
+                        <td>Give Jenny a shock in the Courthouse</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Service with a smile</td>
+                        <td>Don’t mess up the coffee run!</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Seriously? Did you think that would work?</td>
+                        <td>Do something you KNOW isn’t going to end well.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Red Meat</td>
+                        <td>Pain in the cellar.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Rash decision</td>
+                        <td>Sometimes a rash isn’t a bad thing…</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Of course you asked that question!</td>
+                        <td>You’ll all do it… I know you will…</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>That’s not the cheek!</td>
+                        <td>I don’t think Officer Frost expected that on a first date…</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>It’s not looking good</td>
+                        <td>After 2 trial days, things look as bad as they can for Brooke.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>We’ll make a man of him yet</td>
+                        <td>Help Layla steer Jacob onto a better path.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Things are looking up</td>
+                        <td>After 2 trial days, things look as good as they can for Brooke.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>I like to watch</td>
+                        <td>Take 5 sneaky pictures in a single playthrough.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>That’s gonna leave a mark!</td>
+                        <td>Leave a mark somewhere to be seen.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Kiss ass!</td>
+                        <td>Make Officer Frost do the forefeit.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Just for insurance purposes…</td>
+                        <td>Catch Rachael with her own scheme.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>I know you want to…</td>
+                        <td>Bring out your inner child in the bathroom.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>A head rolled</td>
+                        <td>Mess up really badly on the jury.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Guess Who?</td>
+                        <td>Guess the correct answer at the pool.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Good vibrations!</td>
+                        <td>Check that Katie’s remote works.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Finger food</td>
+                        <td>Help Jane get started with a more exciting life.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Encore</td>
+                        <td>That looked so good, I just have to see it again!</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>I dreamed a dream…</td>
+                        <td>Hidden achievement: Have an unexpected person appear in your thoughts.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Don’t blow it at me!</td>
+                        <td>Hidden achievement: How could you?!</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Eww… Cooties!</td>
+                        <td>Avoid everyone’s lips!</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Code breaker!</td>
+                        <td>Can you crack the code?</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Bowling with Layla</td>
+                        <td>Play a different kind of bowling with Layla.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>That’s a bold move!</td>
+                        <td>Hidden achievement: Does Aimee have no shame?</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Back to School</td>
+                        <td>See someone in a school uniform.</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Unanimous</td>
+                        <td>Get every member of the jury to vote for you as head juror.</td>
+                    </tr>
+                </table>
+                <br>
+            </details>
+
+            <details class="accordion"> <!-- update #2 (2025-06-20) – episode 3: knives & dark desires -->
+                <summary>update #2 (2025-06-20) – episode 3: knives & dark desires</summary>
+                <table class="achievements">
+                    <colgroup>
+                        <col span="1" class="achievements--name">
+                        <col span="1">
+                    </colgroup>
+                    <tr class="achievements--not-gained">
+                        <td>Wet Socks!</td>
+                        <td>Whoopsie! Looks like Lily had an accident… Or, did she? ;)</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Ta Daaa!</td>
+                        <td>Perform a magic trick for Rachael</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Super Soaker!</td>
+                        <td>Next time there’s a water fight… I’m on Aimee’s team!</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Stolen Vibrations</td>
+                        <td>Hidden achievement: You thought I’d forgotten about that little black and white gadget, didn’t you?</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Still Snappin’</td>
+                        <td>Hidden achievement: Still taking those pictures, huh?</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Steamy Grinder</td>
+                        <td>Take a trip to the steamroom with Beth and… Grind away…</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Snail Trail!</td>
+                        <td>Hidden achievement: I’ll wear this like a badge of honor!</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Slider</td>
+                        <td>They REALLY should sort out this leaking roof… ;)</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>PUSH THE BUTTON!</td>
+                        <td>Hidden achievement: Oh, how coud you!? Right infront of everyone! :D</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Casually Pitching a Tent</td>
+                        <td>Pitch a tent… In the tent…</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>One Ring To Rule Them All…</td>
+                        <td>I never knew Officer Frost had something in common with Frodo…</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Do You Need A Napkin, Madam?</td>
+                        <td>Whoops! Looks like Mia needs a napkin! Clumsy!</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Lucky Leftie!</td>
+                        <td>Hidden achievement: If only it were a mic, she could drop it at that moment…</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>I’d Like to Check In Please.</td>
+                        <td>Not your usual check-in…</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Iced to Perfection…</td>
+                        <td>Hidden achievement: It’s hard to ice a single cake perfectly… Icing 2? Well, that certainly deserves an achievement…</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Hasslehoff!</td>
+                        <td>I’ll be ready… (I’ll be ready!)</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Glutton For Punishment!</td>
+                        <td>Your bravery is admirable! Enjoy!</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Take the soft route…</td>
+                        <td>Didn’t have the guts to take the scarier option? ;)</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Dam Buster!</td>
+                        <td>Nothing’s holding back that flood!</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Clean Couger</td>
+                        <td>How nice of her to clean up after you! She’s a keeper! ;)</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Bar Snack!</td>
+                        <td>I normally order peanuts with my beer, but tonight…</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>A Stones Blow</td>
+                        <td>Have a little fun with Mia and Layla at the party.</td>
+                    </tr>
+                </table>
+                <br>
+            </details>
+
+            <details class="accordion"> <!-- update #3 (2025-08-05) -->
+                <summary>update #3 (2025-08-05)</summary>
+                <table class="achievements">
+                    <colgroup>
+                        <col span="1" class="achievements--name">
+                        <col span="1">
+                    </colgroup>
+                    <tr class="achievements--not-gained">
+                        <td>Keep Rollin’ Rollin’ Rollin’</td>
+                        <td>Wash well with soap before use…</td>
+                    </tr>
+                </table>
+                <br>
+            </details>
+
+            <details class="accordion"> <!-- update #4 (2026-04-03) -->
+                <summary>update #4 (2026-04-03)</summary>
+                <table class="achievements">
+                    <colgroup>
+                        <col span="1" class="achievements--name">
+                        <col span="1">
+                    </colgroup>
+                    <tr class="achievements--not-gained">
+                        <td>Written in Red</td>
+                        <td>Read Alice’s not so subtle message</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>What a Performance!</td>
+                        <td>Give a 10/10 performance on screen</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Thirsty Dog</td>
+                        <td>Be mistaken for a thirsty dog</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Risky Rendevous</td>
+                        <td>Arrange a date with someone you probably shouldn’t</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Privacy is Valued</td>
+                        <td>Respect the privacy of others</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Pop-up Pirate!</td>
+                        <td>When he pops up, you just got to push him back down again!</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>M’Lady!</td>
+                        <td>Send Jack off to make a fun discovery</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Match Maker</td>
+                        <td>Give Willow the assist</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Mashing Bananas</td>
+                        <td>Be mistaken for a sloppy banana</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Knocked for Six</td>
+                        <td>Watch Jack take a well deserved hit</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>I Guess That’s Fair?</td>
+                        <td>Allow Layla to do something a bit different</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>I Barely Touched You!</td>
+                        <td>Discover pure innocence</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Husband Material</td>
+                        <td>Have Layla pretend you’re her husband</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Huff dat thang!</td>
+                        <td>Watch Jack do something creepy</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Heroic Flatulance</td>
+                        <td>Hidden achievement: Now, why would you do that in a situation like this?</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Hacker Man</td>
+                        <td>Help Officer Frost in her time of need!</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Exploring Uranus</td>
+                        <td>Explore the planets with Jane</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Dated Views</td>
+                        <td>Discover something not from this time</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Clumsy Clappers</td>
+                        <td>I was just trying to tap you on the shoulder… Honest…</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>Back Door to the Basement</td>
+                        <td>Find the backdoor in the basement with Aimee</td>
+                    </tr>
+                    <tr class="achievements--not-gained">
+                        <td>50 Shades of Belt</td>
+                        <td>Show Jane your new belt…</td>
+                    </tr>
+                </table>
+                <br>
+            </details>
+
+            <ul>
+                <li><a href="https://steamdb.info/app/2258290/stats/">achievements</a></li>
+            </ul>
+    
+            <br>
+        </article>
+        <br>
+        </region>
+
+
+        <region id="ścieżka-dźwiękowa">
+        <article>
+            <h3><a href="#ścieżka-dźwiękowa" target="_self"># ścieżka dźwiękowa</a></h3>
+
+            <details class="soundtrack-accordion"> <!-- soundtrack4 -->
+                <summary>soundtrack</summary>
+                <table class="soundtrack4-ost">
+                <colgroup>
+                    <col span="1" class="soundtrack4-ost-title">
+                    <col span="1" class="soundtrack4-ost-author">
+                    <col span="1">
+                </colgroup>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=kQ6-lE2tMyw">the mission</a></td>
+                    <td>kick lee</td>
+                    <td>2:39</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=w9k0fRENPGo">somewhere we were stars (stripped)</a></td>
+                    <td>michael shynes</td>
+                    <td>3:06</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=I212EhscFZE">somewhere we were stars</a></td>
+                    <td>michael shynes</td>
+                    <td>3:07</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=SokipBlAv-g">invisible world</a></td>
+                    <td><abbr title="invisible world">aija alsiņa</abbr></td>
+                    <td>3:12</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=7YZ0zT5ok4Y">mindwipe</a></td>
+                    <td>sémø</td>
+                    <td>2:05</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=uvGcSNiTYnQ">lovu</a></td>
+                    <td><abbr title="color">shu, yimgah</abbr></td>
+                    <td>4:16</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=gOLiU0fQo0w">lovu (stripped)</a></td>
+                    <td><abbr title="color">shu</abbr></td>
+                    <td>4:16</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=9j6hwky2u-U">snowflakes</a></td>
+                    <td>aves</td>
+                    <td>2:43</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=Gvz2zMUj1sw">morning light</a></td>
+                    <td><abbr title="day and night">jonas kolberg</abbr></td>
+                    <td>2:41</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=GUpCYYvGGyk">good morning love</a></td>
+                    <td>eldad zitrin (אלדד ציטרין)</td>
+                    <td>3:28</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=1ietYodarbM">charm</a></td>
+                    <td><abbr title="outward">adrián berenguer</abbr></td>
+                    <td>2:35</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=PJxS-p7GW8M">growing up on me</a></td>
+                    <td><abbr title="year after year">chris mason</abbr></td>
+                    <td>3:43</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=ICLoIcLFgSA">growing up on me (instrumental)</a></td>
+                    <td><abbr title="year after year">chris mason</abbr></td>
+                    <td>3:41</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=PMbIZeh-hY0">rebirth (instrumental)</a></td>
+                    <td><abbr title="like a feather">ziv moran</abbr></td>
+                    <td>4:52</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=8kvhwzPNxFg">ikebe</a></td>
+                    <td>kalukwu</td>
+                    <td>2:24</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=RA40PJisih8">holding on to hope (conclusion)</a></td>
+                    <td>christopher galovan</td>
+                    <td>2:33</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=_FYmv_Lr0Ho">nocturne</a></td>
+                    <td><abbr title="connections">birraj</abbr></td>
+                    <td>2:57</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=rpjEf3p_L-s">penumbra</a></td>
+                    <td><abbr title="penumbra">efgr (ethan rank)</abbr></td>
+                    <td>2:22</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=TMll9odpODQ">come to love the most</a></td>
+                    <td>daniel pratt, gabrielle grace</td>
+                    <td>3:27</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=8Y2E4qwkuVA">come to love the most (instrumental)</a></td>
+                    <td>daniel pratt</td>
+                    <td>3:22</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=bDj3_B51f-U">ballerina</a></td>
+                    <td><abbr title="preludes, book 1 - streams">yehezkel raz</abbr></td>
+                    <td>1:12</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=fhiFF-Qi5Q4">yearning</a></td>
+                    <td><abbr title="witness">adrián berenguer</abbr></td>
+                    <td>3:17</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=i1ArS59Trso">unconscious mind (delta)</a></td>
+                    <td><abbr title="interference">yotam agam</abbr></td>
+                    <td>7:23</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=Y6BRPSWkgRM">illusions</a></td>
+                    <td>john dada, the weathermen</td>
+                    <td>3:11</td>
+                </tr>
+                <tr>
+                    <td>cocktailparty.mp3</td>
+                    <td></td>
+                    <td>2:44</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=aaWOTMYGHZc">a ray of elegance</a></td>
+                    <td><abbr title="timeless">will van de crommert</abbr></td>
+                    <td>2:33</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=hYFKrKjRJ2s">shadows rise</a></td>
+                    <td><abbr title="finding gravity">doug kaufman</abbr></td>
+                    <td>3:47</td>
+                </tr>
+                <tr>
+                    <td><a href="_">sucking starlight</a></td>
+                    <td><abbr title="collapse into light">marc neys</abbr></td>
+                    <td>11:07</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=QDKENZiVISo">hope</a></td>
+                    <td><abbr title="a lifetime">simon wester</abbr></td>
+                    <td>3:46</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=Rr7fRCb2UbE">aisle thots</a></td>
+                    <td><abbr title="elevator music">skipp whitman, jeremy page</abbr></td>
+                    <td>2:36</td>
+                </tr>
+                <tr>
+                    <td><a href="https://artlist.io/royalty-free-music/song/aisle-thots/79508">aisle thots (instrumental)</a></td>
+                    <td><abbr title="elevator music">skipp whitman, jeremy page</abbr></td>
+                    <td>2:29</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=M6MlIuveHc0">rundown streetlights</a></td>
+                    <td><abbr title="stay right there">michael shynes</abbr></td>
+                    <td>4:17</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=8d9UjCZIUPk">rundown streetlights (instrumental)</a></td>
+                    <td><abbr title="stay right there">michael shynes</abbr></td>
+                    <td>4:17</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=0f29kGCFkNs">last universe</a></td>
+                    <td><abbr title="ten lives">daniel brown keys</abbr></td>
+                    <td>2:39</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=vNcZSpno918">bathtub of a monk</a></td>
+                    <td>mee</td>
+                    <td>3:35</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=0j6kWQv4d98">early mornings</a></td>
+                    <td><abbr title="simple things">paper planes</abbr></td>
+                    <td>1:46</td>
+                </tr>
+                <tr>
+                    <td>frost.mp3</td>
+                    <td></td>
+                    <td>2:36</td>
+                </tr>
+                <tr>
+                    <td>gym.mp3</td>
+                    <td></td>
+                    <td>2:08</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=EvQeYt1oOj0">dream family</a></td>
+                    <td><abbr title="innovative technology">evgeny bardyuzha (евгений бардюжа)</abbr></td>
+                    <td>1:59</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=-s22vLzdt_0">within our midst</a></td>
+                    <td>simon wester</td>
+                    <td>2:27</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=5ovbL1TRZNk">for my wife with love</a></td>
+                    <td><abbr title="create the space">zland band</abbr></td>
+                    <td>4:24</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=tHDb3rZMoQw">amber</a></td>
+                    <td><abbr title="portrait">elad perez</abbr></td>
+                    <td>2:20</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=3Hk4B-EeNb0">cold</a></td>
+                    <td><abbr title="looking back from here">laurel violet</abbr></td>
+                    <td>3:04</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=f5Tl3snvs9c">staring</a></td>
+                    <td><abbr title="silhouettes">muted</abbr></td>
+                    <td>2:37</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=zPHeywS9V_U">drifting</a></td>
+                    <td><abbr title="wild things">wonderland</abbr></td>
+                    <td>2:34</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=oWHAGIfMHY4">overcoming</a></td>
+                    <td><abbr title="elements">ardie son</abbr></td>
+                    <td>2:31</td>
+                </tr>
+                <tr>
+                    <td>lc_chesad.mp3</td>
+                    <td></td>
+                    <td>2:15</td>
+                </tr>
+                <tr>
+                    <td>lc_jewellaryjoy.mp3</td>
+                    <td></td>
+                    <td>1:51</td>
+                </tr>
+                <tr>
+                    <td>lc_laylaangry.mp3</td>
+                    <td></td>
+                    <td>1:56</td>
+                </tr>
+                <tr>
+                    <td>lc_library.mp3</td>
+                    <td></td>
+                    <td>2:44</td>
+                </tr>
+                <tr>
+                    <td>lc_newday.mp3</td>
+                    <td></td>
+                    <td>1:44</td>
+                </tr>
+                <tr>
+                    <td>lc_sadjewels.mp3</td>
+                    <td></td>
+                    <td>3:02</td>
+                </tr>
+                <tr>
+                    <td>lc_television.mp3</td>
+                    <td></td>
+                    <td>2:03</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=skW0l8SEeEI">unveil</a></td>
+                    <td><abbr title="at checkout">zland band</abbr></td>
+                    <td>3:33</td>
+                </tr>
+                <tr>
+                    <td>lc_xmasmorning.mp3</td>
+                    <td></td>
+                    <td>1:59</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=IQ4K3PYOfuI">we found each other</a></td>
+                    <td><abbr title="new chapters, new beginnings">birraj singh taneja</abbr></td>
+                    <td>2:07</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=0pNPvXc7UT8">give it all up</a></td>
+                    <td><abbr title="perhaps one day">kyle cox</abbr></td>
+                    <td>6:32</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=ieiaAWUPdys">coming back</a></td>
+                    <td><abbr title="preludes, book 2 - torrents">yehezkel raz</abbr></td>
+                    <td>1:56</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=B9X8pjRwWDw">soulriver</a></td>
+                    <td><abbr title="all memories">daniel brown</abbr></td>
+                    <td>2:06</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=-9B80eimKCc">stay lost with me</a></td>
+                    <td><abbr title="instrumental indie-folk, vol. 2">reed pittman</abbr></td>
+                    <td>2:55</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=wt4xJYP0mIs">stay lost with me (instrumental)</a></td>
+                    <td><abbr title="instrumental indie folk: music for focus and work (indie folk central)">reed pittman</abbr></td>
+                    <td>2:55</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=WSPTmeTQIHk">candle lights</a></td>
+                    <td><abbr title="candle lights">aves</abbr></td>
+                    <td>3:23</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=N2O-ODlVqZ0">i do</a></td>
+                    <td><abbr title="getting married">balloonplanet</abbr></td>
+                    <td>3:05</td>
+                </tr>
+                <tr>
+                    <td>miaroom.mp3</td>
+                    <td></td>
+                    <td>3:06</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=uvGcSNiTYnQ">lovu</a></td>
+                    <td><abbr title="color">shu/jishu, yimgah</abbr></td>
+                    <td>4:16</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=MN9s8BSIMO8">my will</a></td>
+                    <td><abbr title="revolver">rocknstock</abbr></td>
+                    <td>1:55</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=vYeGpc4w6WM">spread the news</a></td>
+                    <td>anthony vega</td>
+                    <td>1:53</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=1yaHiLOAPVc">safe to relax</a></td>
+                    <td><abbr title="tornado / brave enough to dream">gvidon</abbr></td>
+                    <td>2:36</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=eNMpQxfkxlA">sunbeam</a></td>
+                    <td><abbr title="penumbra">ethan rank</abbr></td>
+                    <td>2:56</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=e6aOWfWl--Y">no more rain</a></td>
+                    <td><abbr title="april waves">shinto</abbr></td>
+                    <td>2:17</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=9GSwtRfgyos">in the shadow of doubt</a></td>
+                    <td>sémo</td>
+                    <td>2:42</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=578l4JRoGXg">kindness courage</a></td>
+                    <td>kolby knickerbocker</td>
+                    <td>4:19</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=XKcTg20ETBQ">kindness courage (instrumental)</a></td>
+                    <td>kolby knickerbocker</td>
+                    <td>4:22</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=X5aAY9lAJRQ">stay</a></td>
+                    <td><abbr title="cloud 9">louis island</abbr></td>
+                    <td>2:22</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=NNHF0rxO4aU">stay (instrumental)</a></td>
+                    <td><abbr title="cloud 9">louis island</abbr></td>
+                    <td>2:22</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=q-pQiF_u_oo">professionalism</a></td>
+                    <td><abbr title="closing the corner">t. bless & the professionals</abbr></td>
+                    <td>2:39</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=AM55x8O_ieo">seaside soirée</a></td>
+                    <td><abbr title="sleepy head">fadedaeon</abbr></td>
+                    <td>3:37</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=m4t_6qe6qbQ">welcome the night</a></td>
+                    <td><abbr title="start a new one">zland band</abbr></td>
+                    <td>3:09</td>
+                </tr>
+                <tr>
+                    <td>sc_jewellary.mp3</td>
+                    <td></td>
+                    <td>1:51</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=qjuZdRbmAUM">shake that fever</a></td>
+                    <td><abbr title="the end of the road">juju joint</abbr></td>
+                    <td>4:21</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=MaH-2HMWADY">snowflakes</a></td>
+                    <td><abbr title="snowflakes">aves</abbr></td>
+                    <td>2:43</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=4hjx9Z8GU-0">i see you in light</a></td>
+                    <td><abbr title="winter windows">we dream of eden</abbr></td>
+                    <td>3:58</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=sOimJ5DJhLQ">raining dream</a></td>
+                    <td><abbr title="contemplation">annie zhou</abbr></td>
+                    <td>3:40</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=c-guTo19ZWk">raining dream</a></td>
+                    <td><abbr title="jade heart: original guzheng works">annie zhou</abbr></td>
+                    <td>3:28</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=AEtshyDDNgQ">lights in the dark</a></td>
+                    <td><abbr title="we dream of eden">brander</abbr></td>
+                    <td>3:07</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=4x5GrtlDHDE">lights in the dark (instrumental)</a></td>
+                    <td><abbr title="we dream of eden">brander</abbr></td>
+                    <td>3:08</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=hiDrZVk3QRs">be careful what you wish for</a></td>
+                    <td><abbr title="thursday">quinten coblentz</abbr></td>
+                    <td>2:09</td>
+                </tr>
+                <tr>
+                    <td>startscreen.mp3</td>
+                    <td></td>
+                    <td>2:33</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=B_rPdvGNKTg">bad connection</a></td>
+                    <td><abbr title="dark blood">jimmy svensson</abbr></td>
+                    <td>3:19</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=Rt9eNB6VjBk">free radicals</a></td>
+                    <td>stanley gurvich</td>
+                    <td>4:42</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=Tlpp4_TVFs4">inborn</a></td>
+                    <td><abbr title="the profound">piotr hummel</abbr></td>
+                    <td>3:54</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=aIiHDDBwm_g">that’s what you think (but you think wrong)</a></td>
+                    <td><abbr title="dad rock 2">ok otter</abbr></td>
+                    <td>2:41</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=WD7wAiyqJ6A">that’s what you think (but you think wrong) – instrumental</a></td>
+                    <td><abbr title="crossbow">ok otter</abbr></td>
+                    <td>2:41</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=mYuh7jj363w">love present</a></td>
+                    <td><abbr title="xperience">lux-inspira, megan yagami</abbr></td>
+                    <td>2:00</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=gxzAVBR7hWI">unsettled</a></td>
+                    <td><abbr title="peace & mystery">matt evans</abbr></td>
+                    <td>1:52</td>
+                </tr>
+                <tr>
+                    <td><a href="https://www.youtube.com/watch?v=Wuz6gk3hvTc">creativity (theta)</a></td>
+                    <td><abbr title="interference">yotam agam</abbr></td>
+                    <td>9:06</td>
+                </tr>
+                </table>
+                <br>
+            </details>
+            <br>
+    
+            <br>
+        </article>
+        <br>
+        </region>
+
+
+        <region id="linux">
+        <article>
+        <h3><a href="#linux" target="_self"># linux</a></h3>
+    
+<div> <!-- ścieżki -->
+<header>✱ ścieżki</header>
+<pre class="listing-block">
+<code># ~/.renpy/Juryv001-1624995866</code>
+</pre>
+<ul>
+    <li><a href="https://steamdb.info/app/2258290/">steamdb</a></li>
+</ul>
+<br>
+</div>
+
+        <br>
+        </article>
+        <br>
+        </region>
+
+        
+        <hr>
+        <footer>2026-11-05</footer>
+    </main>
+</body>
+
+</html>
