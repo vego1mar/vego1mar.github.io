@@ -8,8 +8,19 @@
 
     <style>
         @font-face {
-            font-family: "ubuntu", sans-serif;
-            src: url("../fonts/Ubuntu-Regular.ttf");
+            font-family: "ubuntu";
+            src: url("../../fonts/Ubuntu-Regular.ttf") format('regular'),
+                 url("../../fonts/Ubuntu-Medium.ttf") format('medium'),
+                 url("../../fonts/Ubuntu-MediumItalic.ttf") format('medium italic'),
+                 url("../../fonts/Ubuntu-Bold.ttf") format('bold'),
+                 url("../../fonts/Ubuntu-BoldItalic.ttf") format('bold italic'),
+                 url("../../fonts/Ubuntu-Italic.ttf") format('italic'),
+                 url("../../fonts/Ubuntu-Light.ttf") format('light'),
+                 url("../../fonts/Ubuntu-LightItalic.ttf") format('light italic');
+        }
+        @font-face {
+            font-family: "calling-code";
+            src: url("../../fonts/CallingCode-Regular.ttf");
         }
         body {
             font-family: "ubuntu", sans-serif;
@@ -59,7 +70,7 @@
         }
 
         .code-line {
-            font-family: "jetbrains mono", "ubuntu mono", monospace;
+            font-family: "calling-code", "ubuntu mono", monospace;
             background-color: gainsboro;
             border: 0px solid olive;
         }
@@ -79,7 +90,7 @@
         }
         pre.listing-block code {
             counter-increment: listing-counter;
-            font-family: "calling code", "ubuntu mono", monospace;
+            font-family: "calling-code", "ubuntu mono", monospace;
             font-size: 14px;
         }
         pre.listing-block code::before {

@@ -7,9 +7,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
     <style>
+        /* https://stackoverflow.com/questions/38086083/to-use-local-font-in-html-using-font-face/61641683#61641683 */
         @font-face {
-            font-family: "ubuntu", sans-serif;
-            src: url("../fonts/Ubuntu-Regular.ttf");
+            font-family: "ubuntu";
+            src: url("../../fonts/Ubuntu-Regular.ttf") format('regular'),
+                 url("../../fonts/Ubuntu-Medium.ttf") format('medium'),
+                 url("../../fonts/Ubuntu-MediumItalic.ttf") format('medium italic'),
+                 url("../../fonts/Ubuntu-Bold.ttf") format('bold'),
+                 url("../../fonts/Ubuntu-BoldItalic.ttf") format('bold italic'),
+                 url("../../fonts/Ubuntu-Italic.ttf") format('italic'),
+                 url("../../fonts/Ubuntu-Light.ttf") format('light'),
+                 url("../../fonts/Ubuntu-LightItalic.ttf") format('light italic');
+        }
+        @font-face {
+            font-family: "calling-code";
+            src: url("../../fonts/CallingCode-Regular.ttf");
         }
         body {
             font-family: "ubuntu", sans-serif;
@@ -59,7 +71,7 @@
         }
 
         .code-line {
-            font-family: "jetbrains mono", "ubuntu mono", monospace;
+            font-family: "calling-code", "ubuntu mono", monospace;
             background-color: gainsboro;
             border: 0px solid olive;
         }
@@ -79,7 +91,7 @@
         }
         pre.listing-block code {
             counter-increment: listing-counter;
-            font-family: "calling code", "ubuntu mono", monospace;
+            font-family: "calling-code", "ubuntu mono", monospace;
             font-size: 14px;
         }
         pre.listing-block code::before {
@@ -608,9 +620,10 @@
 <div> <!-- saves location -->
 <header>✱ ścieżki</header>
 <pre class="listing-block">
-<code># %USERPROFILE%\AppData\LocalLow\</code>
+<code># <abbr title="C:\Users\%USERNAME%\">%USERPROFILE%</abbr>\Saved Games\Respawn\JediSurvivor\GameUserSettings.sav</code>
+<code># <abbr title="C:\Users\%USERNAME%\AppData\Local\">%LOCALAPPDATA%</abbr>\SwGame\Saved\Config\WindowsNoEditor\GameUserSettings.ini</code>
+<code># <abbr title="C:\Users\%USERNAME%\AppData\Roaming\">%APPDATA%</abbr>\Godot\app_userdata\Hauma</code></code>
 <code># ~/.renpy/beststeam</code>
-<code># $SteamLibrary/steamapps/common/B.E.S.T/game/saves/</code>
 </pre>
 <ul>
     <li><a href="https://steamdb.info/app/1975280/ufs/">save file locations</a></li>
@@ -654,7 +667,7 @@
 
         
         <hr>
-        <footer>2026-10-____</footer>
+        <footer>2026-12-____</footer>
     </main>
 </body>
 
